@@ -1,0 +1,2 @@
+- https://github.com/phpinternalsbook/PHP-Internals-Book
+- https://github.com/takahashi-yugo/php-internals-book-ja
